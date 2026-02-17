@@ -1,0 +1,16 @@
+{
+    "name": "Water Reminder 💖",
+    "short_name": "WaterLove",
+    "start_url": "index.html",
+    "display": "standalone",
+    "background_color": "#ffd6e7",
+    "theme_color": "#ff8fab",
+    "icons": [
+      {
+        "src": "https://cdn-icons-png.flaticon.com/512/992/992700.png",
+        "sizes": "192x192",
+        "type": "image/png"
+      }
+    ]
+  }
+  

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Drink Water Cutie 💖</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+<div class="card">
+  <h1>Hydration for <span id="name">My Love</span> 💕</h1>
+
+  <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" class="mascot">
+
+  <div class="progress">
+    <div id="progressBar"></div>
+  </div>
+
+  <p id="count">0 / 8 glasses</p>
+  <p id="streak">🔥 Streak: 0 days</p>
+  <button id="drinkBtn" onclick="drinkWater()">I drank 💧</button>
+  <button onclick="resetTracker()">Restart 💞</button>
+  
+  
+
+  <p id="message">Stay glowing, cutie ✨</p>
+  <p id="streak">🔥 Streak: 0 days</p>
+</div>
+
+<!-- Floating hearts -->
+<div id="hearts"></div>
+
+<!-- Full screen message -->
+<div id="fullscreenMsg" class="hidden">
+  <div class="popup">
+    <p id="cuteText"></p>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

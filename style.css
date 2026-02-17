@@ -1,0 +1,114 @@
+body {
+    font-family: sans-serif;
+    background: linear-gradient(to bottom, #ffd6e7, #e6f7ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .card {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    width: 300px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  }
+  
+  button {
+    background: #ff8fab;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  
+  button:hover {
+    background: #ff5d8f;
+  }
+  
+  .progress {
+    background: #eee;
+    border-radius: 10px;
+    height: 20px;
+    margin: 10px 0;
+  }
+  
+  #progressBar {
+    background: #87cefa;
+    height: 100%;
+    width: 0%;
+    border-radius: 10px;
+    transition: width 0.3s;
+  }
+  
+  .mascot {
+    width: 80px;
+    margin: 10px;
+  }
+  
+  /* Hearts */
+  .heart {
+    position: fixed;
+    bottom: 0;
+    font-size: 20px;
+    animation: float 3s linear forwards;
+  }
+  
+  @keyframes float {
+    to {
+      transform: translateY(-500px);
+      opacity: 0;
+    }
+  }
+  
+  /* Full screen popup */
+  #fullscreenMsg {
+    position: fixed;
+    display: none;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 214, 231, 0.95);
+    display: none; /* 🔥 default hidden */
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+  }
+  
+  #fullscreenMsg.show {
+    display: flex;
+  }
+  
+  
+  .popup {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 20px;
+    color: #ff5d8f;
+    animation: pop 0.3s ease;
+  }
+  
+  .hidden {
+    display: none;
+  }
+  
+  @keyframes pop {
+    from { transform: scale(0.7); }
+    to { transform: scale(1); }
+  }
+  
+  #progressBar {
+    background: #87cefa;
+    height: 100%;
+    width: 0%;
+    border-radius: 10px;
+    transition: width 0.4s ease;
+  }
+  
